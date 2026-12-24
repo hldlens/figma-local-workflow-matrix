@@ -1,0 +1,13 @@
+category,tool,processing_model,requires_extra_oauth,free_tier,annual_price_usd,ui_languages,best_fit
+export-print-video,Native Figma,Figma cloud canvas / local export,No,Included with Figma,Included,6,Basic single-page PNG/JPG/SVG/RGB-PDF exports without target KB or prepress specs
+export-print-video,FrameParcel (HLDLens),100% local in Figma Desktop (0 file uploads),No (paste license key),Free forever Image Fills & 25-preset Print Frames + monthly export trials,"$94.80/yr ($7.90/mo, taxes included, 13 mo year 1)",12,Teams wanting 5 local export workflows in 1 plugin under strict NDA privacy
+export-print-video,TinyImage Compressor,In-plugin compression,No (license key),Layer downsizing + limited trial runs,$199/yr ($20/mo public rate),English,Teams already standardized on Hypermatic suite
+export-print-video,Print for Figma,Plugin print export,Varies by plan,Limited free tier,Separate paid subscription,English,Print-only workflows that do not need image compression or video
+export-print-video,Downsizer,Local canvas resize,No,Free / community plugin,$0,English,Quick one-off image fill shrink without batch/print/video needs
+export-print-video,Pitchdeck Presentation Studio,Plugin export / hosted deck,No (license key),Limited trials,$199/yr+ (public suite/plugin rate),English,Teams specifically exporting editable PowerPoint/Keynote pitch decks
+copy-sync-l10n,Native Figma Variables,Figma cloud canvas,No,Mode limits depend on Figma plan,Included in Figma tier,6,Small projects within Figma's built-in variable mode limits
+copy-sync-l10n,CopyParcel (HLDLens),"Local-first in Figma (direct device connectors, 0 HLDLens copy storage)",No Figma OAuth (paste license key),Free forever daily toolkit + <=2-frame review HTML + 6 full Pro trials,"$142.80/yr ($11.90/mo, taxes included, 13 mo year 1)",12,"Teams wanting sync, seat-free client review HTML, Auto-Fit L10n & Git i18n locally"
+copy-sync-l10n,CopyDoc Text Kit,In-plugin export/import,No (license key),Limited trials,$299/yr ($29/mo public rate),English,Existing CopyDoc / Hypermatic subscribers doing DOCX/XLSX copy round-trips
+copy-sync-l10n,Google Sheets Sync,Fetches public/shared Google Sheets,No,Free community plugin,$0,English,Simple one-way public Google Sheets data fill without writeback or localization
+copy-sync-l10n,Ditto,Cloud-hosted copy management SaaS,Cloud workspace account,Starter tier with project/string limits,Cloud SaaS per-seat/workspace tiers,English,Enterprises wanting a centralized cloud SaaS copy database across many squads
+copy-sync-l10n,Frontitude,Cloud UX writing SaaS,Cloud workspace account,Free starter tier with limits,Cloud SaaS per-seat tiers,English,UX writing teams preferring a hosted web collaboration SaaS
